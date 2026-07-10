@@ -8,7 +8,7 @@ import pygame
 class AlarmClockApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("Internship Alarm Clock")
+        self.root.title("Alarm Clock")
         self.root.geometry("400x300")
         
         pygame.mixer.init()
